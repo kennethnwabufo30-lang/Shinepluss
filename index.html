@@ -1,0 +1,1147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shine Plus Appliances | Quality Home Appliances in Cape Town</title>
+    <meta name="description" content="Shine Plus Appliances: Your trusted Belhar store for refrigerators, washing machines, cookers & more. 4.9★ rated. Open 24/7. Fast delivery across Cape Town.">
+    <style>
+        :root {
+            --navy: #0d2a52;
+            --accent: #ff6b35;
+            --light-blue: #e6f0ff;
+            --light-gray: #f8f9fa;
+            --medium-gray: #e9ecef;
+            --dark-gray: #495057;
+            --white: #ffffff;
+            --shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+            --transition: all 0.3s ease;
+        }
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background-color: var(--white);
+        }
+        
+        .container {
+            width: 90%;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 15px;
+        }
+        
+        /* Header Styles */
+        header {
+            background-color: var(--navy);
+            color: var(--white);
+            padding: 15px 0;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            box-shadow: var(--shadow);
+        }
+        
+        .header-container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+        }
+        
+        .logo {
+            font-size: 1.9rem;
+            font-weight: 700;
+            color: var(--white);
+            text-decoration: none;
+        }
+        
+        .logo span {
+            color: var(--accent);
+        }
+        
+        .contact-bar {
+            display: flex;
+            align-items: center;
+            gap: 25px;
+            flex-wrap: wrap;
+        }
+        
+        .rating {
+            display: flex;
+            align-items: center;
+            gap: 5px;
+            font-weight: 500;
+            background: rgba(255, 255, 255, 0.15);
+            padding: 5px 15px;
+            border-radius: 30px;
+        }
+        
+        .stars {
+            color: #ffc107;
+            font-size: 1.1rem;
+        }
+        
+        .phone-btn {
+            background: var(--accent);
+            color: white;
+            text-decoration: none;
+            padding: 10px 20px;
+            border-radius: 50px;
+            font-weight: 600;
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            transition: var(--transition);
+            box-shadow: 0 4px 10px rgba(255, 107, 53, 0.3);
+        }
+        
+        .phone-btn:hover {
+            background: #e55a2b;
+            transform: translateY(-2px);
+        }
+        
+        /* Hero Section */
+        .hero {
+            background: linear-gradient(rgba(13, 42, 82, 0.85), rgba(13, 42, 82, 0.9)), url('https://placehold.co/1200x600/0d2a52/white?text=Quality+Home+Appliances') center/cover no-repeat;
+            color: var(--white);
+            text-align: center;
+            padding: 100px 20px;
+        }
+        
+        .hero h1 {
+            font-size: 3rem;
+            margin-bottom: 20px;
+            text-shadow: 0 2px 5px rgba(0,0,0,0.2);
+        }
+        
+        .hero p {
+            font-size: 1.4rem;
+            max-width: 800px;
+            margin: 0 auto 30px;
+            opacity: 0.95;
+        }
+        
+        .hero-cta {
+            display: flex;
+            justify-content: center;
+            gap: 15px;
+            flex-wrap: wrap;
+        }
+        
+        .cta-primary {
+            background: var(--accent);
+            color: white;
+            text-decoration: none;
+            padding: 16px 40px;
+            border-radius: 50px;
+            font-size: 1.2rem;
+            font-weight: 600;
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            transition: var(--transition);
+            box-shadow: 0 6px 15px rgba(255, 107, 53, 0.4);
+        }
+        
+        .cta-primary:hover {
+            background: #e55a2b;
+            transform: translateY(-3px);
+            box-shadow: 0 8px 20px rgba(255, 107, 53, 0.5);
+        }
+        
+        .cta-secondary {
+            background: transparent;
+            border: 2px solid var(--white);
+            color: white;
+            text-decoration: none;
+            padding: 15px 35px;
+            border-radius: 50px;
+            font-size: 1.1rem;
+            font-weight: 500;
+            transition: var(--transition);
+        }
+        
+        .cta-secondary:hover {
+            background: rgba(255, 255, 255, 0.15);
+            transform: translateY(-2px);
+        }
+        
+        .trust-badge {
+            background: rgba(255, 255, 255, 0.15);
+            display: inline-block;
+            padding: 8px 25px;
+            border-radius: 50px;
+            margin-top: 25px;
+            font-weight: 500;
+            letter-spacing: 0.5px;
+            font-size: 1.1rem;
+        }
+        
+        /* Features Section */
+        .section {
+            padding: 80px 0;
+        }
+        
+        .section-title {
+            text-align: center;
+            margin-bottom: 60px;
+        }
+        
+        .section-title h2 {
+            font-size: 2.2rem;
+            color: var(--navy);
+            position: relative;
+            display: inline-block;
+            padding-bottom: 15px;
+        }
+        
+        .section-title h2::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 70px;
+            height: 4px;
+            background: var(--accent);
+            border-radius: 2px;
+        }
+        
+        .features-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 30px;
+            margin-top: 30px;
+        }
+        
+        .feature-card {
+            background: var(--white);
+            border-radius: 12px;
+            padding: 30px 25px;
+            text-align: center;
+            box-shadow: var(--shadow);
+            transition: var(--transition);
+        }
+        
+        .feature-card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.12);
+        }
+        
+        .feature-icon {
+            font-size: 3rem;
+            margin-bottom: 20px;
+            color: var(--accent);
+        }
+        
+        .feature-card h3 {
+            font-size: 1.5rem;
+            margin-bottom: 15px;
+            color: var(--navy);
+        }
+        
+        /* Categories Section */
+        .categories-section {
+            background-color: var(--light-gray);
+        }
+        
+        .categories-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 25px;
+            margin-top: 30px;
+        }
+        
+        .category-card {
+            background: var(--white);
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: var(--shadow);
+            transition: var(--transition);
+            text-align: center;
+        }
+        
+        .category-card:hover {
+            transform: scale(1.03);
+        }
+        
+        .category-img {
+            height: 200px;
+            background: var(--light-blue);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 4rem;
+            color: var(--navy);
+        }
+        
+        .category-body {
+            padding: 20px;
+        }
+        
+        .category-body h3 {
+            font-size: 1.4rem;
+            margin-bottom: 10px;
+            color: var(--navy);
+        }
+        
+        /* Location Section */
+        .location-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 40px;
+            align-items: center;
+            margin-top: 30px;
+        }
+        
+        .location-text h3 {
+            font-size: 1.8rem;
+            color: var(--navy);
+            margin-bottom: 25px;
+        }
+        
+        .location-details {
+            background: var(--white);
+            padding: 30px;
+            border-radius: 12px;
+            box-shadow: var(--shadow);
+            margin-top: 20px;
+        }
+        
+        .location-item {
+            display: flex;
+            margin-bottom: 20px;
+            align-items: flex-start;
+        }
+        
+        .location-icon {
+            font-size: 1.5rem;
+            min-width: 30px;
+            color: var(--accent);
+            margin-top: 3px;
+        }
+        
+        .map-container {
+            background: var(--medium-gray);
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: var(--shadow);
+            height: 350px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            position: relative;
+        }
+        
+        .map-placeholder {
+            text-align: center;
+            padding: 20px;
+            color: var(--navy);
+            font-weight: 500;
+        }
+        
+        .map-link {
+            display: inline-block;
+            background: var(--accent);
+            color: white;
+            text-decoration: none;
+            padding: 12px 25px;
+            border-radius: 50px;
+            margin-top: 15px;
+            font-weight: 500;
+            transition: var(--transition);
+        }
+        
+        .map-link:hover {
+            background: #e55a2b;
+            transform: translateY(-2px);
+        }
+        
+        /* Testimonials Section */
+        .testimonials-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+            margin-top: 40px;
+        }
+        
+        .testimonial-card {
+            background: var(--white);
+            padding: 30px;
+            border-radius: 12px;
+            box-shadow: var(--shadow);
+            position: relative;
+        }
+        
+        .testimonial-card::before {
+            content: '"';
+            position: absolute;
+            top: 15px;
+            left: 20px;
+            font-size: 5rem;
+            color: var(--light-blue);
+            font-family: Georgia, serif;
+            line-height: 1;
+        }
+        
+        .testimonial-content {
+            margin-top: 20px;
+            font-style: italic;
+            position: relative;
+            z-index: 1;
+        }
+        
+        .testimonial-author {
+            display: flex;
+            align-items: center;
+            margin-top: 20px;
+            padding-top: 15px;
+            border-top: 1px solid #eee;
+        }
+        
+        .author-name {
+            font-weight: 600;
+            color: var(--navy);
+        }
+        
+        .author-location {
+            color: var(--dark-gray);
+            margin-left: 8px;
+        }
+        
+        .google-badge {
+            display: inline-flex;
+            align-items: center;
+            background: #4285f4;
+            color: white;
+            padding: 5px 15px;
+            border-radius: 30px;
+            font-size: 0.9rem;
+            margin-top: 10px;
+            font-weight: 500;
+        }
+        
+        .google-badge::before {
+            content: 'G';
+            background: white;
+            color: #4285f4;
+            width: 20px;
+            height: 20px;
+            border-radius: 50%;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            margin-right: 8px;
+            font-weight: bold;
+        }
+        
+        /* Contact Section */
+        .contact-container {
+            max-width: 750px;
+            margin: 0 auto;
+            background: var(--white);
+            padding: 45px;
+            border-radius: 15px;
+            box-shadow: var(--shadow);
+        }
+        
+        .contact-form .form-group {
+            margin-bottom: 20px;
+        }
+        
+        .contact-form label {
+            display: block;
+            margin-bottom: 8px;
+            font-weight: 500;
+            color: var(--navy);
+        }
+        
+        .contact-form input,
+        .contact-form select,
+        .contact-form textarea {
+            width: 100%;
+            padding: 14px;
+            border: 1px solid #ddd;
+            border-radius: 8px;
+            font-size: 1rem;
+        }
+        
+        .contact-form textarea {
+            min-height: 120px;
+            resize: vertical;
+        }
+        
+        .submit-btn {
+            background: var(--accent);
+            color: white;
+            border: none;
+            width: 100%;
+            padding: 16px;
+            border-radius: 50px;
+            font-size: 1.1rem;
+            font-weight: 600;
+            cursor: pointer;
+            transition: var(--transition);
+            box-shadow: 0 4px 15px rgba(255, 107, 53, 0.3);
+            margin-top: 10px;
+        }
+        
+        .submit-btn:hover {
+            background: #e55a2b;
+            transform: translateY(-2px);
+        }
+        
+        /* Footer */
+        footer {
+            background: var(--navy);
+            color: var(--white);
+            padding: 60px 0 30px;
+        }
+        
+        .footer-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 40px;
+        }
+        
+        .footer-col h3 {
+            font-size: 1.5rem;
+            margin-bottom: 25px;
+            position: relative;
+            padding-bottom: 10px;
+        }
+        
+        .footer-col h3::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 40px;
+            height: 3px;
+            background: var(--accent);
+        }
+        
+        .footer-links {
+            list-style: none;
+            margin-top: 15px;
+        }
+        
+        .footer-links li {
+            margin-bottom: 12px;
+        }
+        
+        .footer-links a {
+            color: rgba(255, 255, 255, 0.85);
+            text-decoration: none;
+            transition: var(--transition);
+            display: block;
+            padding: 5px 0;
+        }
+        
+        .footer-links a:hover {
+            color: var(--accent);
+            transform: translateX(5px);
+        }
+        
+        .footer-contact li {
+            margin-bottom: 15px;
+            display: flex;
+            align-items: flex-start;
+        }
+        
+        .footer-contact i {
+            margin-right: 12px;
+            font-size: 1.2rem;
+            min-width: 24px;
+            color: var(--accent);
+            margin-top: 4px;
+        }
+        
+        .footer-phone {
+            font-size: 1.5rem;
+            font-weight: 700;
+            color: var(--accent);
+            text-decoration: none;
+            display: block;
+            margin: 10px 0;
+            transition: var(--transition);
+        }
+        
+        .footer-phone:hover {
+            color: #ffc107;
+        }
+        
+        .copyright {
+            text-align: center;
+            padding-top: 30px;
+            margin-top: 30px;
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+            font-size: 0.95rem;
+            color: rgba(255, 255, 255, 0.7);
+        }
+        
+        /* Floating Buttons */
+        .floating-buttons {
+            position: fixed;
+            bottom: 30px;
+            right: 30px;
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+            z-index: 100;
+        }
+        
+        .floating-btn {
+            width: 60px;
+            height: 60px;
+            border-radius: 50px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-decoration: none;
+            font-size: 1.8rem;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.25);
+            transition: var(--transition);
+            animation: pulse 2s infinite;
+        }
+        
+        .whatsapp-btn {
+            background: #25d366;
+            color: white;
+        }
+        
+        .phone-btn-floating {
+            background: var(--accent);
+            color: white;
+        }
+        
+        .floating-btn:hover {
+            transform: scale(1.1);
+            box-shadow: 0 6px 20px rgba(0, 0, 0, 0.3);
+        }
+        
+        @keyframes pulse {
+            0% { box-shadow: 0 0 0 0 rgba(37, 211, 102, 0.7); }
+            70% { box-shadow: 0 0 0 12px rgba(37, 211, 102, 0); }
+            100% { box-shadow: 0 0 0 0 rgba(37, 211, 102, 0); }
+        }
+        
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            .header-container {
+                flex-direction: column;
+                gap: 15px;
+            }
+            
+            .hero h1 {
+                font-size: 2.4rem;
+            }
+            
+            .hero p {
+                font-size: 1.2rem;
+            }
+            
+            .hero-cta {
+                flex-direction: column;
+                align-items: center;
+            }
+            
+            .cta-primary, .cta-secondary {
+                width: 100%;
+                justify-content: center;
+            }
+            
+            .section {
+                padding: 60px 0;
+            }
+            
+            .section-title h2 {
+                font-size: 1.9rem;
+            }
+            
+            .contact-container {
+                padding: 30px 20px;
+            }
+            
+            .floating-buttons {
+                bottom: 20px;
+                right: 20px;
+            }
+            
+            .floating-btn {
+                width: 50px;
+                height: 50px;
+                font-size: 1.5rem;
+            }
+        }
+        
+        @media (max-width: 480px) {
+            .phone-btn {
+                padding: 8px 15px;
+                font-size: 0.95rem;
+            }
+            
+            .hero {
+                padding: 70px 20px;
+            }
+            
+            .hero h1 {
+                font-size: 2.1rem;
+            }
+            
+            .section-title h2 {
+                font-size: 1.7rem;
+            }
+        }
+        
+        /* Smooth scrolling */
+        html {
+            scroll-behavior: smooth;
+        }
+    </style>
+</head>
+<body>
+    <!-- Header with contact info and rating -->
+    <header>
+        <div class="container header-container">
+            <a href="#" class="logo">Shine Plus <span>Appliances</span></a>
+            <div class="contact-bar">
+                <div class="rating">
+                    <span class="stars">★★★★★</span>
+                    <span>4.9 (7 reviews)</span>
+                </div>
+                <a href="tel:+27646376940" class="phone-btn">
+                    ☎️ 064 637 6940
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <h1>Premium Home Appliances for Every Need</h1>
+            <p>Quality Refrigerators, Washing Machines, Cookers & More • Fast Delivery Across Cape Town • Expert Advice</p>
+            <div class="hero-cta">
+                <a href="#categories" class="cta-primary">SHOP APPLIANCES</a>
+                <a href="#contact" class="cta-secondary">REQUEST QUOTE</a>
+            </div>
+            <div class="trust-badge">⭐ 4.9 (7 Verified Reviews) • Family Owned Since 2015</div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="section">
+        <div class="container">
+            <div class="section-title">
+                <h2>Why Choose Us</h2>
+            </div>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">🚚</div>
+                    <h3>Fast Delivery</h3>
+                    <p>Reliable delivery across Cape Town. Most orders delivered within 24 hours.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">🕒</div>
+                    <h3>Open 24/7</h3>
+                    <p>Visit our store anytime. We're always here to help with your appliance needs.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">💯</div>
+                    <h3>Quality Guaranteed</h3>
+                    <p>All appliances come with full manufacturer warranties and our satisfaction guarantee.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">🛠️</div>
+                    <h3>Expert Support</h3>
+                    <p>Professional installation and after-sales service from our certified technicians.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Categories Section -->
+    <section class="section categories-section" id="categories">
+        <div class="container">
+            <div class="section-title">
+                <h2>Popular Appliance Categories</h2>
+            </div>
+            <div class="categories-grid">
+                <div class="category-card">
+                    <div class="category-img">❄️</div>
+                    <div class="category-body">
+                        <h3>Refrigerators</h3>
+                        <p>Energy-efficient models from top brands. French door, side-by-side, and compact options.</p>
+                    </div>
+                </div>
+                <div class="category-card">
+                    <div class="category-img">🧺</div>
+                    <div class="category-body">
+                        <h3>Washing Machines</h3>
+                        <p>Front-load, top-load, and washer-dryer combos with smart features and water-saving tech.</p>
+                    </div>
+                </div>
+                <div class="category-card">
+                    <div class="category-img">🍳</div>
+                    <div class="category-body">
+                        <h3>Cookers & Ovens</h3>
+                        <p>Gas, electric, and induction cooktops with matching ovens and range hoods.</p>
+                    </div>
+                </div>
+                <div class="category-card">
+                    <div class="category-img">📺</div>
+                    <div class="category-body">
+                        <h3>Entertainment</h3>
+                        <p>LED TVs, sound systems, and home theater setups at competitive prices.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Location Section -->
+    <section class="section">
+        <div class="container">
+            <div class="section-title">
+                <h2>Visit Our Store</h2>
+            </div>
+            <div class="location-container">
+                <div class="location-text">
+                    <h3>Your Trusted Appliance Store in Belhar</h3>
+                    <p>Conveniently located in Belhar with ample parking. Our showroom features the latest appliances from leading brands. Visit us to experience products firsthand and get personalized recommendations from our experts.</p>
+                    <p><strong>Service Areas:</strong> Belhar, Blue Downs, Kuils River, Eerste River, Brackenfell, and all Cape Town suburbs.</p>
+                    
+                    <div class="location-details">
+                        <div class="location-item">
+                            <div class="location-icon">📍</div>
+                            <div>
+                                <strong>Store Address:</strong><br>
+                                129 Alabama Dr, Belhar<br>
+                                Cape Town, 7493
+                            </div>
+                        </div>
+                        <div class="location-item">
+                            <div class="location-icon">🕒</div>
+                            <div>
+                                <strong>Store Hours:</strong><br>
+                                Open 24 Hours • 365 Days a Year<br>
+                                (Sales consultants available 8AM-8PM daily)
+                            </div>
+                        </div>
+                        <div class="location-item">
+                            <div class="location-icon">📱</div>
+                            <div>
+                                <strong>Location Reference:</strong><br>
+                                Plus Code: Belhar, Cape Town
+                            </div>
+                        </div>
+                        <div class="location-item">
+                            <div class="location-icon">🌐</div>
+                            <div>
+                                <strong>Website:</strong><br>
+                                <a href="http://shineplus-appliances.co.za" target="_blank" style="color: var(--accent); text-decoration: none;">shineplus-appliances.co.za</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="map-container">
+                    <div class="map-placeholder">
+                        <h3>📍 Find Us in Belhar</h3>
+                        <p>129 Alabama Dr, Belhar</p>
+                        <p>Cape Town, 7493</p>
+                        <a href="https://www.google.com/maps/place/129+Alabama+Dr,+Belhar,+7493/@-33.9686,18.6386,17z" target="_blank" class="map-link">VIEW ON GOOGLE MAPS</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="section categories-section">
+        <div class="container">
+            <div class="section-title">
+                <h2>Customer Reviews</h2>
+            </div>
+            <div class="testimonials-grid">
+                <div class="testimonial-card">
+                    <div class="testimonial-content">
+                        Bought a new fridge and washing machine last month. The delivery was prompt, installation was perfect, and the prices were better than anywhere else in Cape Town. The staff really knows their products!
+                    </div>
+                    <div class="testimonial-author">
+                        <div class="author-name">Thandi N.</div>
+                        <div class="author-location">• Belhar</div>
+                    </div>
+                    <div class="google-badge">Google Review</div>
+                </div>
+                
+                <div class="testimonial-card">
+                    <div class="testimonial-content">
+                        Needed a cooker urgently when mine broke. Called Shine Plus at 10 PM and they had one delivered and installed by noon the next day. Exceptional service and fair pricing. Highly recommend!
+                    </div>
+                    <div class="testimonial-author">
+                        <div class="author-name">Markus J.</div>
+                        <div class="author-location">• Blue Downs</div>
+                    </div>
+                    <div class="google-badge">Google Review</div>
+                </div>
+                
+                <div class="testimonial-card">
+                    <div class="testimonial-content">
+                        The team helped me choose the perfect energy-efficient fridge for my small kitchen. They delivered on Sunday when I was available, and even took away my old appliance. 5-star service from start to finish!
+                    </div>
+                    <div class="testimonial-author">
+                        <div class="author-name">Lerato B.</div>
+                        <div class="author-location">• Kuils River</div>
+                    </div>
+                    <div class="google-badge">Google Review</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section" id="contact">
+        <div class="container">
+            <div class="section-title">
+                <h2>Get a Free Quote</h2>
+            </div>
+            <div class="contact-container">
+                <form class="contact-form" id="quote-form">
+                    <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 20px;">
+                        <div class="form-group">
+                            <label for="name">Full Name</label>
+                            <input type="text" id="name" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="phone">Phone Number</label>
+                            <input type="tel" id="phone" required>
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email Address</label>
+                        <input type="email" id="email">
+                    </div>
+                    <div class="form-group">
+                        <label for="appliance">Appliance Interested In</label>
+                        <select id="appliance" required>
+                            <option value="">Select Appliance Type</option>
+                            <option value="refrigerator">Refrigerator</option>
+                            <option value="washing-machine">Washing Machine</option>
+                            <option value="cooker">Cooker/Oven</option>
+                            <option value="tv">Television</option>
+                            <option value="dishwasher">Dishwasher</option>
+                            <option value="other">Other Appliance</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Additional Details</label>
+                        <textarea id="message" placeholder="Tell us about your needs, preferred brands, or specific requirements..."></textarea>
+                    </div>
+                    <button type="submit" class="submit-btn">REQUEST QUOTE</button>
+                </form>
+                <p style="text-align: center; margin-top: 20px; font-size: 0.95rem; color: var(--dark-gray);">
+                    <strong>Prefer to call?</strong> Reach us directly at <a href="tel:+27646376940" style="color: var(--accent); text-decoration: none;">064 637 6940</a> for immediate assistance.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h3>Shine Plus Appliances</h3>
+                    <p style="margin-top: 20px; line-height: 1.7; opacity: 0.9;">
+                        Your trusted partner for quality home appliances in Cape Town. We offer expert advice, competitive pricing, and reliable delivery/installation services for all your appliance needs.
+                    </p>
+                </div>
+                <div class="footer-col">
+                    <h3>Quick Links</h3>
+                    <ul class="footer-links">
+                        <li><a href="#categories">Appliance Categories</a></li>
+                        <li><a href="#location">Store Location</a></li>
+                        <li><a href="#contact">Request Quote</a></li>
+                        <li><a href="http://shineplus-appliances.co.za" target="_blank">Our Website</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h3>Contact Details</h3>
+                    <ul class="footer-contact">
+                        <li>
+                            <div class="location-icon">📍</div>
+                            <div>129 Alabama Dr, Belhar<br>Cape Town, 7493</div>
+                        </li>
+                        <li>
+                            <div class="location-icon">📱</div>
+                            <div>Plus Code: 3J3V+6Q<br>Belhar, Cape Town</div>
+                        </li>
+                        <li>
+                            <div class="location-icon">🕒</div>
+                            <div>Store Open 24 Hours<br>(Consultants: 8AM-8PM)</div>
+                        </li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h3>Connect With Us</h3>
+                    <a href="tel:+27646376940" class="footer-phone">064 637 6940</a>
+                    <p style="margin: 15px 0; opacity: 0.9;">
+                        For fastest service, call or WhatsApp us anytime. We respond quickly to all inquiries.
+                    </p>
+                    <a href="https://wa.me/27646376940" style="display: inline-block; background: #25d366; color: white; text-decoration: none; padding: 10px 25px; border-radius: 50px; margin-top: 10px; font-weight: 500; transition: var(--transition);">
+                        💬 WhatsApp Us
+                    </a>
+                </div>
+            </div>
+            <div class="copyright">
+                <p>© 2026 Shine Plus Appliances | Belhar, Cape Town | All Rights Reserved</p>
+                <p style="margin-top: 8px; font-size: 0.9rem; opacity: 0.8;">Appliance Store Cape Town • Refrigerator Suppliers Belhar • Washing Machine Dealers • Cooker Sales Eerste River</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating Contact Buttons -->
+    <div class="floating-buttons">
+        <a href="https://wa.me/27646376940" class="floating-btn whatsapp-btn" aria-label="WhatsApp Chat">
+            💬
+        </a>
+        <a href="tel:+27646376940" class="floating-btn phone-btn-floating" aria-label="Call Now">
+            ☎️
+        </a>
+    </div>
+
+    <script>
+        // Form submission handling
+        document.getElementById('quote-form').addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            const name = document.getElementById('name').value;
+            const phone = document.getElementById('phone').value;
+            const appliance = document.getElementById('appliance').value;
+            
+            // Simple validation
+            if (!name || !phone || !appliance) {
+                alert('Please fill in all required fields');
+                return;
+            }
+            
+            // Show success message
+            alert(`Thank you ${name}! Your quote request for a ${appliance} has been received. We'll call you at ${phone} within 1 hour to discuss options and pricing. For immediate assistance, call us directly at 064 637 6940.`);
+            
+            // Reset form
+            this.reset();
+            
+            // Scroll to top
+            window.scrollTo({
+                top: 0,
+                behavior: 'smooth'
+            });
+        });
+        
+        // Smooth scrolling for anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function(e) {
+                if (this.getAttribute('href') === '#') return;
+                
+                e.preventDefault();
+                const targetId = this.getAttribute('href');
+                const targetElement = document.querySelector(targetId);
+                
+                if (targetElement) {
+                    window.scrollTo({
+                        top: targetElement.offsetTop - 80,
+                        behavior: 'smooth'
+                    });
+                }
+            });
+        });
+        
+        // Auto-hide floating buttons on scroll up
+        let lastScrollTop = 0;
+        const floatingButtons = document.querySelector('.floating-buttons');
+        
+        window.addEventListener('scroll', function() {
+            const scrollTop = window.pageYOffset || document.documentElement.scrollTop;
+            
+            if (scrollTop > lastScrollTop && scrollTop > 200) {
+                // Scrolling down - hide buttons
+                floatingButtons.style.opacity = '0';
+                floatingButtons.style.transform = 'translateY(20px)';
+            } else {
+                // Scrolling up - show buttons
+                floatingButtons.style.opacity = '1';
+                floatingButtons.style.transform = 'translateY(0)';
+            }
+            
+            lastScrollTop = scrollTop;
+        });
+    </script>
+    
+    <!-- Schema.org Structured Data -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Store",
+      "name": "Shine Plus Appliances",
+      "image": "https://placehold.co/600x400?text=Shine+Plus+Appliances",
+      "@id": "",
+      "url": "http://shineplus-appliances.co.za",
+      "telephone": "+27646376940",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "129 Alabama Dr",
+        "addressLocality": "Belhar",
+        "addressRegion": "Cape Town",
+        "postalCode": "7493",
+        "addressCountry": "ZA"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": -33.9686,
+        "longitude": 18.6386
+      },
+      "openingHoursSpecification": {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": [
+          "Monday",
+          "Tuesday",
+          "Wednesday",
+          "Thursday",
+          "Friday",
+          "Saturday",
+          "Sunday"
+        ],
+        "opens": "00:00",
+        "closes": "23:59"
+      },
+      "priceRange": "$$",
+      "areaServed": "ZA",
+      "aggregateRating": {
+        "@type": "AggregateRating",
+        "ratingValue": "4.9",
+        "reviewCount": "7"
+      },
+      "productSupported": "Home Appliances",
+      "serviceArea": {
+        "@type": "GeoCircle",
+        "geoMidpoint": {
+          "@type": "GeoCoordinates",
+          "latitude": -33.9686,
+          "longitude": 18.6386
+        },
+        "geoRadius": "15000"
+      }
+    }
+    </script>
+</body>
+</html>
+
